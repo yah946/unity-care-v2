@@ -52,7 +52,7 @@ Connexion via email et mot de passe.
 
 ---
 
-## 🛂 Rôles & Permissions
+## 🛂 Rôles and Permissions
 
 | Fonctionnalité | Admin | Doctor | Patient |
 |----------------|-------|--------|---------|
