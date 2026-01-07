@@ -1,0 +1,9 @@
+{
+    "name": "composer/unity_care_v2",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "app\\" : "app/"
+        }
+    }
+}

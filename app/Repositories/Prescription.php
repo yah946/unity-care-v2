@@ -1,4 +1,5 @@
 <?php
+namespace app\repo;
 require_once 'Model.php';
 class Prescription extends Model{
     private $id;

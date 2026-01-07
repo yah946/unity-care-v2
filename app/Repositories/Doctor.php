@@ -1,4 +1,5 @@
 <?php
+namespace app\repo;
 require_once 'User.php';
 class Dcotor extends User{
     private $specialization;

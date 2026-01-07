@@ -1,4 +1,5 @@
 <?php
+namespace app\classes;
 require_once 'Model.php';
 class User extends Model{
     protected $id;

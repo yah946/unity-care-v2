@@ -1,4 +1,5 @@
 <?php
+namespace app\repo;
 require_once 'Model.php';
 class User extends Model{
     protected $id;
@@ -48,3 +49,5 @@ class User extends Model{
         $this->role=$role;
     }
 }
+$user = new User();
+$user->connection();

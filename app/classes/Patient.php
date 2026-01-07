@@ -1,4 +1,5 @@
 <?php
+namespace app\classes;
 require_once 'User.php';
 class Patient extends User{
     private $gender;

@@ -1,4 +1,5 @@
 <?php
+namespace app\repo;
 require_once 'Model.php';
 class Department extends Model{
     private $id;

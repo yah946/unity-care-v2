@@ -1,4 +1,5 @@
 <?php
+namespace app\classes;
 require_once 'Model.php';
 class Medication extends Model{
     private $id;

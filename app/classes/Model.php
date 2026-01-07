@@ -1,4 +1,5 @@
 <?php
+namespace app\classes;
 class Model{
     protected static $conn;
     public static function connection(){
