@@ -1,15 +1,20 @@
 <?php
 namespace app\classes;
 require_once 'User.php';
-class Dcotor extends User{
+class Doctor extends User{
     private $specialization;
+    private Department $dept;
     public function getId(){
         return $this->id;
     }
     public function getSpecialization(){
         return $this->specialization;
     }
-    public function setFirstName($specialization){
+    public function setSpecialization($specialization){
         $this->specialization=$specialization;
     }
+    // function addPerscription(){
+    //     $this->dept[] = new Department()
+    // }
+
 }

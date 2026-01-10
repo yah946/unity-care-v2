@@ -1,7 +1,7 @@
 <?php
 namespace app\classes;
 require_once 'Model.php';
-class User extends Model{
+class User{
     protected $id;
     protected $first_name;
     protected $last_name;
@@ -9,6 +9,13 @@ class User extends Model{
     protected $email;
     protected $password;
     protected $role;
+    public function __construct($id,$f_name,$l_name,$username,$e,$passwd){
+        $this->first_name = $f_name;
+        $this->last_name = $l_name;
+        $this->username = $username;
+        $this->email = $e;
+        $this->password = $passwd;
+    }
     public function getId(){
         return $this->id;
     }

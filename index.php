@@ -36,42 +36,42 @@
 </head>
 <body class="flex">
     <aside class="relative w-60 shadow-xl h-screen flex-col pt-4">
-        <div class="flex items-center gap-2 cursor-pointer mb-4 justify-self-center">
-            <img class="w-12 h-12" src="./logo.png" alt="logo">
+        <a href="index.php" class="flex items-center gap-2 cursor-pointer mb-4 justify-self-center">
+            <img class="w-12 h-12" src="./assets/images/logo.png" alt="logo">
             <h1 class="font-medium uppercase">Unity<span class="font-light uppercase">Care</span></h1>
-        </div>
-        <div class="text-nowrap flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+        </a>
+        <a href="index.php" class="text-nowrap flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-house"></i>
-            <a href="#">home</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>home</p>
+        </a>
+        <a href="./assets/ui/doctor.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-user-doctor"></i>
-            <a href="#">Doctors</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>Doctors</p>
+        </a>
+        <a href="./assets/ui/patient.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-bed-pulse"></i>
-            <a href="#">Patient</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>Patient</p>
+        </a>
+        <a href="./assets/ui/department.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-building"></i>
-            <a href="#">Department</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>Department</p>
+        </a>
+        <a href="./assets/ui/appointment.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-list-check"></i>
-            <a href="#">appointment</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>appointment</p>
+        </a>
+        <a href="./assets/ui/medication.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-apple-whole"></i>
-            <a href="#">medication</a>
-        </div>
-        <div class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>medication</p>
+        </a>
+        <a href="./assets/ui/prescription.php" class="flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-file-waveform"></i>
-            <a href="#">prescription</a>
-        </div>
-        <div class="absolute bottom-6 w-full flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
+            <p>prescription</p>
+        </a>
+        <a href="./assets/ui/doctor.php" class="absolute bottom-6 w-full flex gap-3 uppercase p-3 items-center cursor-pointer hover:text-[#fff] hover:bg-linear-65 hover:from-[#2dc257] hover:to-[#6be88c]">
             <i class="fa-solid fa-arrow-right-from-bracket"></i>
-            <a href="#">logout</a>
-        </div>
+            <p>logout</p>
+        </a>
     </aside>
     <main class="flex flex-col gap-8 w-full">
         <section class="title p-2 uppercase">
@@ -93,16 +93,16 @@
                     <p>500</p>
                 </div>
                 <div>
-                    <i class="fa-solid fa-heart-pulse"></i>
+                    <i class="fa-solid fa-stethoscope"></i>
                 </div>
             </div>
             <div class="w-56 p-3 rounded-xl flex items-center justify-between bg-linear-65 from-[#75bbd9] to-[#379ecb]">
                 <div>
-                    <h3>Total Doctors</h3>
+                    <h3>Appointment</h3>
                     <p>500</p>
                 </div>
                 <div>
-                    <i class="fa-solid fa-heart-pulse"></i>
+                    <i class="fa-solid fa-calendar-check"></i>
                 </div>
             </div>
             <div class="w-56 p-3 rounded-xl flex items-center justify-between bg-linear-65 from-[#c278db] to-[#c278db]">

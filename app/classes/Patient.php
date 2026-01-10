@@ -6,7 +6,14 @@ class Patient extends User{
     private $phone;
     private $date_of_birth;
     private $address;
-    public function getId(){
+    public function __construct($id,$f_name,$l_name,$username,$e,$passwd,$gender,$phone,$date_of_birth,$address) {
+        parent::__construct($id,$f_name,$l_name,$username,$e,$passwd);
+        $this->gender = $gender;
+        $this->phone = $phone;
+        $this->date_of_birth = $date_of_birth;
+        $this->address = $address;
+    }
+    public function getId(): mixed{
         return $this->id;
     }
     public function getGender(){

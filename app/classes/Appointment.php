@@ -5,6 +5,8 @@ class Prescription extends Model{
     private $id;
     private $date;
     private $time;
+    private Dcotor $doctor;
+    private Patient $patient;
     private $reason;
     private $status;
     public function getId(){

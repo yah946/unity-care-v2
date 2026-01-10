@@ -21,6 +21,7 @@
             <select name="department">
                 <option value="">not Implemented yet</option>
             </select>
+            <button class="bg-[#36c960] rounded-xl w-[400px] h-[38px] block text-[#fff] cursor-pointer" type="submit">Insert</button>
         </form>
     </main>
 </body>

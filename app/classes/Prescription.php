@@ -1,9 +1,12 @@
 <?php
 namespace app\classes;
 require_once 'Model.php';
-class Prescription extends Model{
+class Prescription {
     private $id;
     private $date;
+    private Doctor $doctor;
+    private Patient $patient;
+    private Medication $medication;
     private $dosage_instruction;
     public function getId(){
         return $this->id;

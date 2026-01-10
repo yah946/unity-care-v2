@@ -1,37 +1,45 @@
 <?php
+// namespace app\repo;
 namespace app\repo;
 use PDO;
 class Model{
     protected static $dbname='unity_care';
     protected static $conn;
+    protected $table = 'users';
     public function getConnection(){
         if(static::$conn===null){
             static::$conn = new PDO("mysql:host=localhost;dbname=".static::$dbname, 'root', '');
         }
         return static::$conn;
     }
-    public function header(){
+    public function getHeader(){
         $sql="SELECT COLUMN_NAME
         FROM INFORMATION_SCHEMA.COLUMNS
-        WHERE TABLE_SCHEMA = ?
-        AND TABLE_NAME = ?
+        WHERE TABLE_SCHEMA = \"'unity_care'\"
+        AND TABLE_NAME = \"$this->table\"
         ORDER BY ORDINAL_POSITION;";
-        $stmt = static::getConnection()->prepare($sql);
-        $stmt->execute([static::$dbname,'users']);
-        $columns = $stmt->fetchAll(PDO::FETCH_ASSOC);
+        $columns = static::getConnection()->query($sql)->fetchAll(PDO::FETCH_ASSOC);
         $header = "";
-        $placeholder = "";
         foreach ($columns as $column){
             $header .="$column[COLUMN_NAME], ";
-            $placeholder .= "?, ";
         }
-        $header =  rtrim($header,", ");
-        $placeholder = rtrim($placeholder,", ");
+        $header = rtrim($header,", ");
         return $header;
     }
-    public function create(){
-        $stm = static::getConnection()->prepare('insert into table values ())');
-        $stm->execute();
+    public function getPlaceholder(){
+        $headers = explode(', ',$this->getHeader());
+        $placeholder = '';
+        foreach($headers as $header){
+            $placeholder.='?, ';
+        }
+        $placeholder = rtrim($placeholder,", ");
+        return $placeholder;
+    }
+    public function create($obj){
+        // $stm = static::getConnection()->prepare("insert into $this->table values (".$this->getPlaceholder()."))");
+        // $stm->execute();
+        
+        echo $this->getPlaceholder();
     }
     public function edit($id){
         $stm=static::getConnection()->prepare('update table set where id=?');
@@ -50,4 +58,5 @@ class Model{
     }
 }
 $test = new Model();
-$test->select();
+// $test->create();
+$test->getHeader();

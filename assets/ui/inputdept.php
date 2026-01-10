@@ -13,8 +13,8 @@
         </div>
         <form class="flex flex-col gap-4 m-auto" action="">
             <input  class="border border-2 w-[400px] pl-4 pr-2 h-[38px] block border-[#6ed486]" type="text" placeholder="Name">
-            <input  class="border border-2 w-[400px] pl-4 pr-2 h-[38px] block border-[#6ed486]" type="text" placeholder="Instruction">
-            <input  class="border border-2 w-[400px] pl-4 pr-2 h-[38px] block border-[#6ed486]" type="text" placeholder="address">
+            <input  class="border border-2 w-[400px] pl-4 pr-2 h-[38px] block border-[#6ed486]" type="text" placeholder="Location">
+            <button class="bg-[#36c960] rounded-xl w-[400px] h-[38px] block text-[#fff] cursor-pointer" type="submit">Insert</button>
         </form>
     </main>
 </body>

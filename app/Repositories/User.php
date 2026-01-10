@@ -50,4 +50,4 @@ class User extends Model{
     }
 }
 $user = new User();
-$user->connection();
+$user->getConnection();
